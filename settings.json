@@ -1,0 +1,23 @@
+{
+    "instaBot": [
+        {
+          "igUsername": "offertenonstop",
+          "igPassword": "YOUR_SECRET",
+          "hashtags": ["offerte", "tecnologia", "sconti", "gratis"],
+          "likeAmmount": 900,
+          "followAmmount": 900,
+          "unfollowAmmount": 900,
+          "toFollowFollowersAccounts": ["offertepuntotech"]
+        }
+    ],
+
+    "functions": [
+        {
+          "followByTags": "True",
+          "likeByTags": "True",
+          "followUserFollowers": "True",
+          "unfollowUsers": "False",
+          "unfollowInstaBotFollow": "True"
+        }
+    ]
+}
