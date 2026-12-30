@@ -1,0 +1,3 @@
+instapy
+clarifai==2.6.2
+emoji<2
